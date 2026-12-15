@@ -91,17 +91,14 @@ function IsPrimeNumber(num){
 // Find Factors of number
 function findFactorsOfNumber(num){    
     let factors = [];
-    factors.push(num)
+    factors.push(1)
     let i = 2;
-    while(num > 1){
+    while(num >= i){
         if(num % i === 0){
-            num /= i;
-            factors.push(num);
+            factors.push(i);
         }
-        else{
-            i+=1;
-        }
+        i+=1;
     }
 
-    return factors.reverse().join(",");
+    return factors.join(",");
 }
