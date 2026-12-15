@@ -2,7 +2,7 @@
 for(let i = 1; i <= 5; i++)
 {
     const number = Math.floor(Math.random() * 200) + 1;
-    
+
     // Print Number
     console.log("Number :-", number);
     console.log("Sum of first", number, "is:", SumOfFirstNNumbers(number));
@@ -70,11 +70,11 @@ function IsArmstrongNumber(num){
 
 // Function to check the number is Prime number or not
 function IsPrimeNumber(num){
-    if(num < 1)
+    if(num <= 1)
         return false;
 
     if(num === 2 || num === 3)
-        return false;
+        return true;
 
     if(num % 2 === 0 || num % 3 === 0)
         return false;
